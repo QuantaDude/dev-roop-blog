@@ -32,20 +32,20 @@ MCA graduate and software developer focused on backend engineering and AI-powere
 
 ## Experience
 
+### Open-Source Contributor, OpenEXR *— Academy Software Foundation*
+
+September 2026
+
+- Refactored documentation examples into standalone CMake OBJECT libraries, reducing incremental build times by 53% and enabling CI to detect missing headers and enforce explicit dependency inclusion.[PR #2647](https://github.com/AcademySoftwareFoundation/openexr/pull/2647).
+- Investigated encoder corruption in the LJ2K development branch and a potential data race in OpenEXRCore's `unpack.c`. [Issue #2675](https://github.com/AcademySoftwareFoundation/openexr/issues/2675) · [Issue #2670](https://github.com/AcademySoftwareFoundation/openexr/issues/2670).
+- Redesigned the documentation website with navigation cards, light/dark themes, version switching, and improved documentation structure. [PR #2657](https://github.com/AcademySoftwareFoundation/openexr/pull/2657).
+
 ### Open-Source Contributor, OpenImageIO *— Academy Software Foundation*
 
 September 2026
 
 - Implemented LJ2K and ZSTD compression support in the OpenEXR plugin across the C++ and Core APIs, including compression quality-level handling. [PR #5495](https://github.com/AcademySoftwareFoundation/OpenImageIO/pull/5495).
 - Added version-gated regression tests for three compression formats, updated the bundled OpenEXR version in GitHub Actions CI, and updated documentation.
-
-### Open-Source Contributor, OpenEXR *— Academy Software Foundation*
-
-September 2026
-
-- Refactored documentation examples to compile as standalone CMake OBJECT libraries, allowing CI to detect missing headers and ensuring examples explicitly include their dependencies. [PR #2647](https://github.com/AcademySoftwareFoundation/openexr/pull/2647).
-- Investigated encoder corruption in the LJ2K development branch and a potential data race in OpenEXRCore's `unpack.c`. [Issue #2675](https://github.com/AcademySoftwareFoundation/openexr/issues/2675) · [Issue #2670](https://github.com/AcademySoftwareFoundation/openexr/issues/2670).
-- Redesigned the documentation website with navigation cards, light/dark themes, version switching, and improved documentation structure. [PR #2657](https://github.com/AcademySoftwareFoundation/openexr/pull/2657).
 
 ### Backend Intern, PearlThoughts *— Remote*
 

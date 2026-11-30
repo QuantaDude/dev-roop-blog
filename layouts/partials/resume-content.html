@@ -22,12 +22,14 @@
           {{ with .Params.portfolio }}<a href="{{ . }}">My Website</a>{{ end }}
           {{ if and .Params.portfolio .Params.github }} | {{ end }}
           {{ with .Params.github }}<a href="{{ . }}">GitHub</a>{{ end }}
-          {{ if and .Params.github .Params.linkedin }} | {{ end }}
+          {{ if and .Params.github .Params.linkedin}} | {{ end }}
           {{ with .Params.linkedin }}<a href="{{ . }}">LinkedIn</a>{{ end }}
-          {{ if and .Params.linkedin .Params.codewars}} | {{ end }}
-          {{ with .Params.codewars}}<a href="{{ . }}">Codewars</a>{{ end }}
-          {{ if and .Params.codewars .Params.leetcode}} | {{ end }}
+          {{ if and .Params.linkedin .Params.leetcode}} | {{ end }}
+          <!-- {{ with .Params.codewars}}<a href="{{ . }}">Codewars</a>{{ end }} -->
+          <!-- {{ if and .Params.codewars .Params.leetcode}} | {{ end }} -->
           {{ with .Params.leetcode}}<a href="{{ . }}">Leetcode</a>{{ end }}
+          {{ if and .Params.leetcode .Params.selfhostedgit}} | {{ end }}
+          {{ with .Params.selfhostedgit}}<a href="{{ . }}">Selfhosted Git</a>{{ end }}
         </p>
         
 

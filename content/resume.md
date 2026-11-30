@@ -2,12 +2,13 @@
 title: "Abhirup Bhattacharyya"
 subtitle: "Software Development Engineer · Backend & Systems Development"
 layout: "resume"
-date: 2026-11-07
+date: 2026-11-30
 location: "Uttar Pradesh, India"
 phone: "(+91) 89-2974-1066"
 email: "abhirup27022001@outlook.com"
 portfolio: "https://quantadude.github.io/dev-roop-blog"
 github: "https://github.com/quantadude"
+selfhostedgit: "https://git.roop-dev.space/roop"
 linkedin: "https://linkedin.com/in/abroop"
 codewars: "https://www.codewars.com/users/QuantaDude/"
 leetcode: "https://leetcode.com/u/abhirup27/"
@@ -16,7 +17,7 @@ download: "/files/resume.pdf"
 
 ## Summary
 
-MCA graduate and software developer focused on backend engineering and AI-powered systems. Experience building TypeScript/Node.js APIs, asynchronous job processing, database-backed applications, and local LLM-powered code search systems. Open-source contributor to Academy Software Foundation projects, with experience in C++, CI/CD, debugging, and software testing. Interested in building scalable, reliable AI infrastructure.
+MCA graduate and software developer focused on backend engineering, systems development, and AI-powered applications. Experienced in building TypeScript/Node.js APIs, asynchronous job processing, database-backed applications, and local LLM-powered code search systems. Open-source contributor to Academy Software Foundation projects, with experience in C++, CI/CD, debugging, and software testing.
 
 ## Technical Skills
 

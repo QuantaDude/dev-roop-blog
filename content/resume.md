@@ -60,10 +60,9 @@ July 2025 – August 2025
 
 [Deployed Application](https://www.roop-dev.space/) | [GitHub](https://github.com/QuantaDude/RAG-codebase)
 
-- Built a codebase search system combining structural code parsing with semantic search, chunking source code into functions, classes, and methods.
-- Implemented a local LLM-powered query parser to extract structural constraints and a code-embedding model to generate semantic representations.
+- Built a codebase search system combining structural code parsing with semantic search, chunking source code into functions and methods; achieves 86% top-10 accuracy and 0.77 MRR@10 end-to-end on a labeled 806-function benchmark.
+- Implemented a local LLM query parser (Qwen3-4B via node-llama-cpp) extracting structural constraints from natural-language queries, paired with a local code-embedding model (jina-code-embeddings) for semantic representations.
 - Integrated PostgreSQL with pgvector for cosine-similarity search and HNSW indexing to retrieve relevant code chunks.
-- Used local GGUF models for query understanding and code embeddings through node-llama-cpp.
 
 ### Algorithm Visualizer *— C++, TypeScript, React, WebAssembly, Pyodide*
 
@@ -80,13 +79,6 @@ July 2025 – August 2025
 - Developed an inventory management application for Shopify stores with JWT authentication and role-based authorization.
 - Implemented BullMQ background jobs and scheduled tasks for synchronizing inventory data across Redis, PostgreSQL, and Shopify.
 - Integrated Shopify Payments with a credits-based billing system.
-
-### AI-Generated Music Detection API SDK *— TypeScript, Vitest*
-
-[GitHub](https://github.com/TtesseractT/uhmbrella-api)
-
-- Developed a runtime-agnostic JavaScript SDK with client initialization, retries, request validation, and error handling.
-- Added runtime assertions, automated Vitest tests, and JSDoc documentation; reported a Jobs API bug.
 
 ## Education
 

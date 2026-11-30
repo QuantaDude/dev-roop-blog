@@ -10,7 +10,6 @@ portfolio: "https://quantadude.github.io/dev-roop-blog"
 github: "https://github.com/quantadude"
 selfhostedgit: "https://git.roop-dev.space/roop"
 linkedin: "https://linkedin.com/in/abroop"
-codewars: "https://www.codewars.com/users/QuantaDude/"
 leetcode: "https://leetcode.com/u/abhirup27/"
 download: "/files/resume.pdf"
 ---

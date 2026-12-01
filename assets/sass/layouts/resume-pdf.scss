@@ -122,7 +122,7 @@ main.resume {
       h2 {
         clear: both;              // start below any floated entry header
         margin: 0 0 3pt;
-        padding: 4pt 0 1pt;       // padding (not margin) so the gap survives clearance
+        padding: 10pt 0 2pt;       // padding (not margin) so the gap survives clearance
         border-bottom: 0.7pt solid $navy;
         font-size: 10pt;
         line-height: 12pt;
@@ -141,7 +141,7 @@ main.resume {
       h3 {
         float: left;
         clear: both;
-        margin: 2.5pt 0 0;
+        margin: 8.5pt 0 0;
         padding: 0 8pt 0 0;
         font-size: 9pt;
         line-height: 11.2pt;
